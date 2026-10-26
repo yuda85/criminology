@@ -16,6 +16,8 @@ const CONFIG = {
   REPLY_TO: '',
   SENDER_NAME: 'יום עיון קרימינולוגים קליניים – שער מנשה',
   TIMEZONE: 'Asia/Jerusalem',
+  // מספר הנרשמים המרבי. כשמגיעים אליו – ההרשמה נסגרת והטופס נעלם מהדף.
+  MAX_REGISTRATIONS: 140,
 };
 
 const EVENT = {
@@ -60,8 +62,14 @@ function setup() {
   SpreadsheetApp.getActiveSpreadsheet().setSpreadsheetTimeZone(CONFIG.TIMEZONE);
 }
 
-/** בדיקה מהירה בדפדפן שה-Web app פעיל. */
-function doGet() {
+/**
+ * ?action=status – הדף שואל אם נותרו מקומות.
+ * בלי פרמטרים – בדיקה מהירה בדפדפן שה-Web app פעיל.
+ */
+function doGet(e) {
+  if (e && e.parameter && e.parameter.action === 'status') {
+    return json_({ ok: true, open: count_(getSheet_()) < CONFIG.MAX_REGISTRATIONS });
+  }
   return ContentService.createTextOutput('OK – טופס ההרשמה פעיל');
 }
 
@@ -85,6 +93,8 @@ function doPost(e) {
   try {
     lock.waitLock(20000);
     sheet = getSheet_();
+    // הבדיקה בתוך הנעילה – שתי הרשמות בו-זמנית לא יעברו את המכסה
+    if (count_(sheet) >= CONFIG.MAX_REGISTRATIONS) return json_({ ok: false, error: 'full' });
     sheet.appendRow([
       Utilities.formatDate(new Date(), CONFIG.TIMEZONE, 'yyyy-MM-dd HH:mm:ss'),
       safe_(data.firstName),
@@ -127,6 +137,11 @@ function doPost(e) {
 function getSheet_() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   return ss.getSheetByName(CONFIG.SHEET_NAME) || ss.insertSheet(CONFIG.SHEET_NAME);
+}
+
+/** מספר הנרשמים = מספר השורות מתחת לשורת הכותרות. */
+function count_(sheet) {
+  return Math.max(sheet.getLastRow() - 1, 0);
 }
 
 function clean_(v) {
@@ -200,7 +215,7 @@ function sendConfirmation_(data, payment) {
 function notifyOrganizer_(data, payment, total) {
   MailApp.sendEmail(
     CONFIG.ORGANIZER_EMAIL,
-    'הרשמה חדשה ליום העיון: ' + data.firstName + ' ' + data.lastName + ' (סה"כ ' + total + ')',
+    'הרשמה חדשה ליום העיון: ' + data.firstName + ' ' + data.lastName + ' (' + total + '/' + CONFIG.MAX_REGISTRATIONS + ')',
     [
       'שם: ' + data.firstName + ' ' + data.lastName,
       'טלפון: ' + data.phone,

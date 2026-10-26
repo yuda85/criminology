@@ -647,6 +647,12 @@
             <h3>ההרשמה ליום העיון נסגרה</h3>
             <p>תודה על ההתעניינות. נשמח לראותכם ביום העיון הבא.</p>
           </div>
+
+          <div class="success" id="full" hidden>
+            <h3 id="full-title" tabindex="-1">ההרשמה מלאה</h3>
+            <p>כל המקומות ביום העיון נתפסו, וההרשמה נסגרה.</p>
+            <p>תודה רבה על ההתעניינות ועל הרצון להיות חלק מיום העיון.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -670,6 +676,14 @@
       eventDay: new Date(2026, 11, 7) // 7 בדצמבר 2026 (חודשים ב-JS מתחילים מ-0)
     };
 
+    /* ----- סגירת הרשמה: 'closed' = אחרי האירוע, 'full' = נגמרו המקומות ----- */
+    function closeRegistration(panelId) {
+      document.getElementById('form-wrap').hidden = true;
+      document.getElementById(panelId).hidden = false;
+      document.getElementById('hero-cta').textContent = 'ההרשמה נסגרה';
+      document.getElementById('sticky-cta').style.display = 'none';
+    }
+
     /* ----- ספירה לאחור + סגירת הרשמה אחרי האירוע ----- */
     (function () {
       const today = new Date(); today.setHours(0, 0, 0, 0);
@@ -679,10 +693,16 @@
       else if (days === 1) el.textContent = 'מחר!';
       else if (days === 0) el.textContent = 'היום!';
       if (days >= 0) el.hidden = false;
-      if (days < 0) {
-        document.getElementById('form-wrap').hidden = true;
-        document.getElementById('closed').hidden = false;
-      }
+      if (days < 0) closeRegistration('closed');
+    })();
+
+    /* ----- האם נותרו מקומות? (המכסה נקבעת ב-Code.gs) ----- */
+    (function () {
+      if (!document.getElementById('closed').hidden) return;
+      fetch(CONFIG.scriptUrl + '?action=status')
+        .then(r => r.json())
+        .then(s => { if (s.ok && s.open === false) closeRegistration('full'); })
+        .catch(() => {}); // אם הבדיקה נכשלה הטופס נשאר פתוח – השרת עדיין אוכף את המכסה
     })();
 
     /* ----- קישור ליומן Google ----- */
@@ -816,6 +836,11 @@
         try {
           const res = await fetch(CONFIG.scriptUrl, { method: 'POST', body: data });
           const out = await res.json();
+          if (out.error === 'full') {
+            closeRegistration('full');
+            document.getElementById('full-title').focus();
+            return;
+          }
           if (!out.ok) throw new Error(out.error || 'server');
           document.getElementById('success-name').textContent = ' ' + value('firstName').trim();
           document.getElementById('success-email').textContent = value('email').trim();

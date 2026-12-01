@@ -673,7 +673,8 @@
     /* ===== הגדרות: להדביק כאן את כתובת ה-Web App של Google Apps Script ===== */
     const CONFIG = {
       scriptUrl: 'https://script.google.com/macros/s/AKfycbygXW3NW00z71BcBWW2K1N7yTq0NJcfJgge8dT9x2A2CD6yP8_-JDl0dF8X2dTpjgI/exec',
-      eventDay: new Date(2026, 11, 7) // 7 בדצמבר 2026 (חודשים ב-JS מתחילים מ-0)
+      eventDay: new Date(2026, 11, 7), // 7 בדצמבר 2026 (חודשים ב-JS מתחילים מ-0)
+      registrationOpen: false // false = ההרשמה סגורה (הטופס לא מוצג, מופיעה הודעת "ההרשמה מלאה")
     };
 
     /* ----- סגירת הרשמה: 'closed' = אחרי האירוע, 'full' = נגמרו המקומות ----- */
@@ -699,6 +700,7 @@
     /* ----- האם נותרו מקומות? (המכסה נקבעת ב-Code.gs) ----- */
     (function () {
       if (!document.getElementById('closed').hidden) return;
+      if (!CONFIG.registrationOpen) { closeRegistration('full'); return; }
       fetch(CONFIG.scriptUrl + '?action=status')
         .then(r => r.json())
         .then(s => { if (s.ok && s.open === false) closeRegistration('full'); })

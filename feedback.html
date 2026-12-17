@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>משוב | יום העיון "קירות נופלים בטיפול" – שער מנשה</title>
+  <meta name="description" content="תודה שהייתם איתנו ביום העיון &quot;קירות נופלים בטיפול&quot;. נשמח לשמוע מה לקחתם מההרצאות ומהיום כולו – כ-3 דקות.">
+  <meta name="theme-color" content="#FAF7F2">
+
+  <!-- שיתוף בוואטסאפ / פייסבוק -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:title" content="משוב – יום העיון &quot;קירות נופלים בטיפול&quot;">
+  <meta property="og:description" content="תודה שהייתם איתנו. נשמח לשמוע מה לקחתם מההרצאות ומהיום כולו – כ-3 דקות.">
+  <meta property="og:image" content="https://yuda85.github.io/criminology/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-2: #F3EDE4;
+      --ink: #2B2420;
+      --ink-soft: #564A42;
+      --ink-mute: #6E6259;
+      --accent: #8A5A38;
+      --accent-ink: #6B4227;
+      --accent-soft: #F2E7DA;
+      --line: #E4D9CC;
+      --danger: #A3302A;
+      --success: #3D6A48;
+      --radius: 14px;
+      --shadow: 0 1px 2px rgba(43, 36, 32, .05), 0 18px 40px -18px rgba(43, 36, 32, .25);
+      --font-display: "Frank Ruhl Libre", "David Libre", Georgia, serif;
+      --font-body: "Assistant", "Heebo", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      color-scheme: light;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--accent-ink); text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+    [dir="ltr"] { unicode-bidi: isolate; }
+
+    .skip-link {
+      position: absolute; inset-inline-start: 16px; top: -60px; z-index: 50;
+      background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 8px; text-decoration: none;
+    }
+    .skip-link:focus { top: 12px; color: #fff; }
+
+    .container { width: min(1080px, 100%); margin-inline: auto; padding-inline: 20px; }
+    .narrow { width: min(760px, 100%); margin-inline: auto; }
+
+    h1, h2, h3 { font-family: var(--font-display); font-weight: 700; line-height: 1.2; margin: 0; }
+    .kicker {
+      display: inline-block; font-weight: 600; font-size: .95rem; color: var(--accent-ink);
+      letter-spacing: .02em; margin-bottom: 8px;
+    }
+    .ornament {
+      display: flex; align-items: center; justify-content: center; gap: 14px;
+      color: var(--accent); margin-top: 14px;
+    }
+    .ornament::before, .ornament::after { content: ""; height: 1px; width: 56px; background: var(--line); }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      padding-block: 28px clamp(36px, 6vw, 64px);
+      background:
+        linear-gradient(to bottom, rgba(250, 247, 242, .15) 0%, rgba(250, 247, 242, .55) 55%, var(--bg) 100%),
+        url("assets/mist.jpg") center 30% / cover no-repeat;
+    }
+    .topbar { display: flex; align-items: center; gap: 14px; margin-bottom: clamp(24px, 5vw, 48px); }
+    .topbar img { width: 54px; height: auto; }
+    .topbar p { margin: 0; font-weight: 600; font-size: .95rem; line-height: 1.35; color: var(--ink-soft); }
+    .topbar a { color: inherit; text-decoration: none; display: flex; align-items: center; gap: 14px; }
+
+    .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(28px, 5vw, 56px); align-items: center; }
+    .eyebrow { font-weight: 600; color: var(--accent-ink); font-size: 1rem; margin: 0 0 14px; }
+    .hero h1 { font-size: clamp(2.3rem, 6vw, 3.6rem); line-height: 1.1; letter-spacing: -.01em; }
+    .hero .lead {
+      font-family: var(--font-display); font-size: clamp(1.2rem, 2.6vw, 1.45rem); line-height: 1.6;
+      color: var(--ink-soft); margin: 18px 0 0; max-width: 34ch;
+    }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 22px 0 0; padding: 0; list-style: none; color: var(--ink-mute); font-weight: 600; font-size: .95rem; }
+    .meta li { display: inline-flex; align-items: center; gap: 8px; }
+    .meta svg { width: 18px; height: 18px; color: var(--accent); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; align-items: center; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 50px; padding: 12px 28px; border-radius: 999px; border: 1px solid transparent;
+      font: 700 1.05rem/1 var(--font-body); text-decoration: none; cursor: pointer;
+      transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-ink); color: #fff; }
+    .btn-primary:active { transform: translateY(1px); }
+    .btn-ghost { background: transparent; color: var(--accent-ink); border-color: var(--line); }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent-ink); background: rgba(255, 255, 255, .5); }
+    .btn[disabled] { opacity: .7; cursor: progress; }
+
+    /* ---------- תמונות (ממלא מקום עד שמגיעות תמונות אמיתיות) ---------- */
+    .photo {
+      position: relative; margin: 0; overflow: hidden; border-radius: 18px;
+      background: var(--surface-2); box-shadow: var(--shadow); border: 6px solid #fff;
+    }
+    .photo img { width: 100%; height: 100%; object-fit: cover; }
+    .photo-hero { aspect-ratio: 4 / 3; }
+    .photo .ph {
+      display: none; position: absolute; inset: 0; place-content: center; justify-items: center; gap: 8px;
+      text-align: center; padding: 16px; color: var(--ink-mute); font-weight: 600; font-size: .95rem;
+      background:
+        repeating-linear-gradient(135deg, transparent 0 14px, rgba(138, 90, 56, .05) 14px 28px),
+        var(--surface-2);
+      outline: 2px dashed #CDBBA7; outline-offset: -12px; border-radius: 12px;
+    }
+    .photo .ph svg { width: 34px; height: 34px; color: var(--accent); opacity: .8; }
+    .photo .ph code { font: 500 .8rem/1.3 ui-monospace, Consolas, monospace; color: var(--ink-mute); direction: ltr; }
+    .photo.is-empty img { display: none; }
+    .photo.is-empty .ph { display: grid; }
+
+    .moments { padding-block: 0 clamp(28px, 5vw, 48px); }
+    .moments-title { text-align: center; font-size: 1.05rem; font-weight: 600; color: var(--ink-mute); margin: 0 0 14px; font-family: var(--font-body); }
+    .moments-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .moments-row .photo { aspect-ratio: 3 / 2; border-width: 4px; }
+
+    /* ---------- Form ---------- */
+    .survey { padding-block: clamp(8px, 2vw, 16px) clamp(56px, 9vw, 96px); }
+    .form-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 22px;
+      box-shadow: var(--shadow); padding: clamp(22px, 5vw, 44px);
+    }
+    .form-intro { margin: 0 0 8px; color: var(--ink-soft); text-align: center; }
+    .form-note { margin: 0 0 30px; color: var(--ink-mute); text-align: center; font-size: .95rem; }
+
+    .part { margin: 0 0 40px; }
+    .part:last-of-type { margin-bottom: 28px; }
+    .part-head { display: flex; align-items: baseline; gap: 12px; margin: 0 0 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+    .part-head .num {
+      flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
+      background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; font-size: .95rem;
+      transform: translateY(-3px);
+    }
+    .part-head h2 { font-size: clamp(1.4rem, 3vw, 1.7rem); }
+    .part-head p { margin: 2px 0 0; color: var(--ink-mute); font-size: .95rem; }
+
+    label, legend { display: block; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
+    fieldset { border: 0; padding: 0; margin: 0 0 22px; min-width: 0; }
+    .field { margin-bottom: 22px; }
+    .req { color: var(--accent); margin-inline-start: 2px; }
+    .opt { color: var(--ink-mute); font-weight: 400; font-size: .92rem; margin-inline-start: 6px; }
+    .hint { font-size: .92rem; color: var(--ink-mute); margin: 6px 0 0; }
+    .field-error { color: var(--danger); font-size: .95rem; font-weight: 600; margin: 8px 0 0; }
+    .field-error:empty { display: none; }
+
+    input[type="text"], textarea {
+      width: 100%; min-height: 50px; padding: 12px 14px; border-radius: 10px;
+      border: 1px solid #D6CABC; background: #FFFDFB; color: var(--ink);
+      font: 400 1.0625rem/1.55 var(--font-body);
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    textarea { resize: vertical; min-height: 96px; }
+    input::placeholder, textarea::placeholder { color: #9A8F86; }
+    input:hover, textarea:hover { border-color: #C3B4A4; }
+    input:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(138, 90, 56, .18); }
+
+    /* דירוג 1–5 */
+    .rate { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; max-width: 380px; }
+    .rate label { position: relative; margin: 0; }
+    .rate input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+    .rate span {
+      display: grid; place-items: center; height: 48px; border-radius: 12px;
+      border: 1px solid #D6CABC; background: #FFFDFB; font-weight: 700; font-size: 1.1rem;
+      font-variant-numeric: tabular-nums; cursor: pointer; transition: all .15s ease;
+    }
+    .rate input:hover + span { border-color: var(--accent); }
+    .rate input:checked + span { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .rate input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .rate-ends { display: flex; justify-content: space-between; max-width: 380px; margin-top: 6px; font-size: .88rem; color: var(--ink-mute); }
+    fieldset[aria-invalid="true"] .rate span { border-color: var(--danger); }
+
+    /* כרטיס הרצאה */
+    .lecture {
+      border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(16px, 3.5vw, 24px);
+      margin-bottom: 16px; background: var(--bg);
+    }
+    .lecture-head { display: flex; gap: 14px; align-items: center; margin-bottom: 16px; }
+    .avatar {
+      position: relative; flex: none; width: 60px; height: 60px; margin: 0; border-radius: 50%; overflow: hidden;
+      background: var(--accent-soft); border: 3px solid #fff; box-shadow: 0 2px 8px -2px rgba(43, 36, 32, .25);
+    }
+    .avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .avatar span {
+      display: none; position: absolute; inset: 0; place-items: center;
+      font: 700 1.15rem/1 var(--font-display); color: var(--accent-ink);
+    }
+    .avatar.is-empty img { display: none; }
+    .avatar.is-empty span { display: grid; }
+    .lecture h3 { font-size: 1.2rem; font-weight: 500; line-height: 1.35; }
+    .lecture .who { margin: 2px 0 0; color: var(--ink-soft); font-size: .98rem; }
+    .lecture fieldset { margin-bottom: 16px; }
+    .lecture legend { font-weight: 600; font-size: .98rem; color: var(--ink-soft); }
+    .lecture .field { margin-bottom: 0; }
+    .lecture label { font-weight: 600; font-size: .98rem; color: var(--ink-soft); }
+
+    /* בחירה מרובה */
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip { position: relative; margin: 0; }
+    .chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+    .chip span {
+      display: inline-flex; align-items: center; gap: 6px; min-height: 46px; padding: 10px 18px;
+      border-radius: 999px; border: 1px solid #D6CABC; background: #FFFDFB; font-weight: 600; cursor: pointer;
+      transition: all .15s ease;
+    }
+    .chip input:hover + span { border-color: var(--accent); }
+    .chip input:checked + span { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-ink); }
+    .chip input:checked + span::before { content: "✓"; font-weight: 700; }
+    .chip input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+    #heardOther-wrap { margin-top: 12px; }
+
+    .hp { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+    .submit-row { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
+    .submit-row .btn { width: 100%; font-size: 1.1rem; min-height: 54px; }
+    .privacy { font-size: .9rem; color: var(--ink-mute); text-align: center; margin: 0; }
+    .spinner {
+      width: 18px; height: 18px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .45);
+      border-top-color: #fff; animation: spin .8s linear infinite; display: none;
+    }
+    .is-sending .spinner { display: inline-block; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .form-status {
+      margin: 0 0 16px; padding: 14px 16px; border-radius: 12px; font-weight: 600;
+      background: #FBEDEB; color: var(--danger); border: 1px solid #F0CFCB;
+    }
+    .form-status:empty { display: none; }
+
+    .success { text-align: center; padding-block: 12px; }
+    .success .check {
+      width: 64px; height: 64px; border-radius: 50%; margin: 0 auto 18px; display: grid; place-items: center;
+      background: #E7F0E8; color: var(--success);
+    }
+    .success .check svg { width: 32px; height: 32px; }
+    .success h2 { font-size: 1.8rem; margin-bottom: 10px; }
+    .success p { color: var(--ink-soft); margin: 0 0 8px; }
+    .success .actions { justify-content: center; }
+
+    footer {
+      padding-block: 40px 56px; text-align: center; color: var(--ink-mute); font-size: .95rem;
+      border-top: 1px solid var(--line);
+    }
+    footer img { width: 40px; margin: 0 auto 12px; opacity: .85; }
+    footer p { margin: 0; }
+
+    .reveal { animation: rise .7s ease both; }
+    .reveal-2 { animation-delay: .12s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-art { max-width: 560px; margin-inline: auto; width: 100%; }
+    }
+    @media (max-width: 640px) {
+      body { font-size: 1rem; }
+      .container { padding-inline: 16px; }
+      .actions .btn { flex: 1 1 auto; }
+      .moments-row {
+        grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%;
+        overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; gap: 12px;
+      }
+      .moments-row .photo { scroll-snap-align: center; box-shadow: none; }
+      .avatar { width: 52px; height: 52px; }
+      .rate span { height: 46px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#survey">דילוג לשאלון</a>
+
+  <!-- ===================== HERO ===================== -->
+  <header class="hero">
+    <div class="container">
+      <div class="topbar">
+        <a href="./">
+          <img src="assets/logo.png" alt="" width="223" height="217">
+          <p>המרכז לבריאות הנפש שער מנשה<br>סקטור קרימינולוגים קליניים</p>
+        </a>
+      </div>
+
+      <div class="hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">משוב · "קירות נופלים בטיפול" · לזכרה של תמי קרוק</p>
+          <h1>תודה שהייתם איתנו</h1>
+          <p class="lead">מקווים שנהניתם ונתרמתם מהתכנים. נשמח לשמוע את דעתכם על ההרצאות לאורך היום ועל ההתנהלות.</p>
+          <ul class="meta">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>כ־3 דקות</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>השם – רשות</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="#survey">לשאלון</a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal reveal-2">
+          <!-- תמונה ראשית מיום העיון (רוחבית). להחליף את הקובץ assets/photos/hero.jpg -->
+          <figure class="photo photo-hero">
+            <img src="assets/photos/hero.jpg" width="1200" height="900"
+                 alt="האולם ביום העיון &quot;קירות נופלים בטיפול&quot;"
+                 onerror="this.parentNode.classList.add('is-empty')">
+            <div class="ph" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3.5"/></svg>
+              תמונה ראשית מיום העיון
+              <code>assets/photos/hero.jpg</code>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== רגעים מיום העיון ===================== -->
+    <section class="moments" aria-label="רגעים מיום העיון">
+      <div class="container">
+        <p class="moments-title">רגעים מיום העיון</p>
+        <div class="moments-row">
+          <figure class="photo">
+            <img src="assets/photos/moment-1.jpg" alt="רגע מיום העיון" loading="lazy" onerror="this.parentNode.classList.add('is-empty')">
+            <div class="ph" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>
+              <code>moment-1.jpg</code>
+            </div>
+          </figure>
+          <figure class="photo">
+            <img src="assets/photos/moment-2.jpg" alt="רגע מיום העיון" loading="lazy" onerror="this.parentNode.classList.add('is-empty')">
+            <div class="ph" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>
+              <code>moment-2.jpg</code>
+            </div>
+          </figure>
+          <figure class="photo">
+            <img src="assets/photos/moment-3.jpg" alt="רגע מיום העיון" loading="lazy" onerror="this.parentNode.classList.add('is-empty')">
+            <div class="ph" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>
+              <code>moment-3.jpg</code>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== השאלון ===================== -->
+    <section class="survey" id="survey" aria-labelledby="survey-title">
+      <div class="container narrow">
+        <div class="form-card">
+          <div id="form-wrap">
+            <div style="text-align:center">
+              <span class="kicker">שאלון משוב</span>
+              <h2 id="survey-title" style="font-size:clamp(1.7rem,4vw,2.2rem)">איך היה לכם?</h2>
+              <div class="ornament" aria-hidden="true">✦</div>
+            </div>
+            <p class="form-intro" style="margin-top:18px">כל השאלות רשות, חוץ מהדירוג הכללי של היום.</p>
+            <p class="form-note">חלק מהמחשבות עשויות להופיע בסיכום יום העיון – תמיד ללא שמות.</p>
+            <p class="form-status" id="form-status" role="alert"></p>
+
+            <form id="fb-form" novalidate>
+
+              <!-- ===== 1. ההרצאות ===== -->
+              <div class="part">
+                <div class="part-head">
+                  <span class="num" aria-hidden="true">1</span>
+                  <div>
+                    <h2>ההרצאות</h2>
+                    <p>דירוג ומחשבות על כל הרצאה. אפשר לדלג על הרצאה שלא הייתם בה.</p>
+                  </div>
+                </div>
+
+                <!-- תמונות מרצים: assets/photos/speaker-1.jpg … speaker-5.jpg (ריבועיות). בלי תמונה מוצגים ראשי תיבות. -->
+                <article class="lecture">
+                  <div class="lecture-head">
+                    <figure class="avatar"><img src="assets/photos/speaker-1.jpg" alt="" loading="lazy" onerror="this.parentNode.classList.add('is-empty')"><span aria-hidden="true">ק"ד</span></figure>
+                    <div>
+                      <h3 id="l1-title">חלימה טלפתית בזמן בו "קירות נופלים"</h3>
+                      <p class="who">ד"ר קרן דאון</p>
+                    </div>
+                  </div>
+                  <fieldset aria-describedby="l1-title">
+                    <legend>עד כמה ההרצאה הייתה משמעותית עבורך?</legend>
+                    <div class="rate" data-name="l1_rate"></div>
+                  </fieldset>
+                  <div class="field">
+                    <label for="l1_text">בקצרה, מוזמנים לכתוב מחשבות ותחושות בעקבות ההרצאה</label>
+                    <textarea id="l1_text" name="l1_text" rows="3" maxlength="2000"></textarea>
+                  </div>
+                </article>
+
+                <article class="lecture">
+                  <div class="lecture-head">
+                    <figure class="avatar"><img src="assets/photos/speaker-2.jpg" alt="" loading="lazy" onerror="this.parentNode.classList.add('is-empty')"><span aria-hidden="true">ג"א</span></figure>
+                    <div>
+                      <h3 id="l2-title"><span dir="ltr" lang="en">The uninvited guest: Mirrored grief in the therapeutic space</span></h3>
+                      <p class="who">ג'ואנה אל משלי</p>
+                    </div>
+                  </div>
+                  <fieldset aria-describedby="l2-title">
+                    <legend>עד כמה ההרצאה הייתה משמעותית עבורך?</legend>
+                    <div class="rate" data-name="l2_rate"></div>
+                  </fieldset>
+                  <div class="field">
+                    <label for="l2_text">בקצרה, מוזמנים לכתוב מחשבות ותחושות בעקבות ההרצאה</label>
+                    <textarea id="l2_text" name="l2_text" rows="3" maxlength="2000"></textarea>
+                  </div>
+                </article>
+
+                <article class="lecture">
+                  <div class="lecture-head">
+                    <figure class="avatar"><img src="assets/photos/speaker-3.jpg" alt="" loading="lazy" onerror="this.parentNode.classList.add('is-empty')"><span aria-hidden="true">ק"ב</span></figure>
+                    <div>
+                      <h3 id="l3-title">"עשיתי? או קרה לי?": מורכבות טיפולית בשכול הורי מונחה אשם</h3>
+                      <p class="who">ד"ר קרן בונביט</p>
+                    </div>
+                  </div>
+                  <fieldset aria-describedby="l3-title">
+                    <legend>עד כמה ההרצאה הייתה משמעותית עבורך?</legend>
+                    <div class="rate" data-name="l3_rate"></div>
+                  </fieldset>
+                  <div class="field">
+                    <label for="l3_text">בקצרה, מוזמנים לכתוב מחשבות ותחושות בעקבות ההרצאה</label>
+                    <textarea id="l3_text" name="l3_text" rows="3" maxlength="2000"></textarea>
+                  </div>
+                </article>
+
+                <article class="lecture">
+                  <div class="lecture-head">
+                    <figure class="avatar"><img src="assets/photos/speaker-4.jpg" alt="" loading="lazy" onerror="this.parentNode.classList.add('is-empty')"><span aria-hidden="true">ע"ב</span></figure>
+                    <div>
+                      <h3 id="l4-title">"הסדק בחדר": כשהפנטזיה הטיפולית פוגשת מציאות</h3>
+                      <p class="who">עמרי בינג</p>
+                    </div>
+                  </div>
+                  <fieldset aria-describedby="l4-title">
+                    <legend>עד כמה ההרצאה הייתה משמעותית עבורך?</legend>
+                    <div class="rate" data-name="l4_rate"></div>
+                  </fieldset>
+                  <div class="field">
+                    <label for="l4_text">בקצרה, מוזמנים לכתוב מחשבות ותחושות בעקבות ההרצאה</label>
+                    <textarea id="l4_text" name="l4_text" rows="3" maxlength="2000"></textarea>
+                  </div>
+                </article>
+
+                <article class="lecture">
+                  <div class="lecture-head">
+                    <figure class="avatar"><img src="assets/photos/speaker-5.jpg" alt="" loading="lazy" onerror="this.parentNode.classList.add('is-empty')"><span aria-hidden="true">ע"ב</span></figure>
+                    <div>
+                      <h3 id="l5-title">ממואר: הילכו שניהם יחד? מציאות וקליניקה בתקופת מלחמה</h3>
+                      <p class="who">עדי בוזגלו</p>
+                    </div>
+                  </div>
+                  <fieldset aria-describedby="l5-title">
+                    <legend>עד כמה ההרצאה הייתה משמעותית עבורך?</legend>
+                    <div class="rate" data-name="l5_rate"></div>
+                  </fieldset>
+                  <div class="field">
+                    <label for="l5_text">בקצרה, מוזמנים לכתוב מחשבות ותחושות בעקבות ההרצאה</label>
+                    <textarea id="l5_text" name="l5_text" rows="3" maxlength="2000"></textarea>
+                  </div>
+                </article>
+              </div>
+
+              <!-- ===== 2. היום כולו ===== -->
+              <div class="part">
+                <div class="part-head">
+                  <span class="num" aria-hidden="true">2</span>
+                  <div><h2>היום כולו</h2></div>
+                </div>
+
+                <fieldset id="overall-group" aria-describedby="err-overall">
+                  <legend>באיזו מידה יום העיון היה משמעותי עבורך?<span class="req" aria-hidden="true">*</span></legend>
+                  <div class="rate" data-name="overall" data-required></div>
+                  <p class="field-error" id="err-overall"></p>
+                </fieldset>
+
+                <fieldset>
+                  <legend>מידת שביעות הרצון מהכיבוד שהוגש לאורך היום (בוקר וצהריים)</legend>
+                  <div class="rate" data-name="food" data-low="לא מרוצה כלל" data-high="מאוד מרוצה"></div>
+                </fieldset>
+              </div>
+
+              <!-- ===== 3. עוד קצת ===== -->
+              <div class="part">
+                <div class="part-head">
+                  <span class="num" aria-hidden="true">3</span>
+                  <div><h2>עוד קצת</h2></div>
+                </div>
+
+                <fieldset>
+                  <legend>איך שמעת על יום העיון? <span class="opt">אפשר לבחור כמה</span></legend>
+                  <div class="chips">
+                    <label class="chip"><input type="checkbox" name="heard" value="מייל"><span>מייל</span></label>
+                    <label class="chip"><input type="checkbox" name="heard" value="וואטסאפ"><span>וואטסאפ</span></label>
+                    <label class="chip"><input type="checkbox" name="heard" value="עמית/ה"><span>עמית או עמיתה</span></label>
+                    <label class="chip"><input type="checkbox" name="heard" value="מקום העבודה"><span>דרך מקום העבודה</span></label>
+                    <label class="chip"><input type="checkbox" name="heard" value="רשתות חברתיות"><span>רשתות חברתיות</span></label>
+                    <label class="chip"><input type="checkbox" name="heard" value="אחר" id="heard-other"><span>אחר</span></label>
+                  </div>
+                  <div id="heardOther-wrap" hidden>
+                    <label for="heardOther" class="hint" style="margin:0 0 6px">איך?</label>
+                    <input type="text" id="heardOther" name="heardOther" maxlength="200">
+                  </div>
+                </fieldset>
+
+                <div class="field">
+                  <label for="topics">על אילו נושאים הייתם רוצים לשמוע ביום העיון הבא?</label>
+                  <textarea id="topics" name="topics" rows="3" maxlength="2000"></textarea>
+                </div>
+
+                <div class="field">
+                  <label for="comments">הערות והארות להעביר לצוות המארגן</label>
+                  <textarea id="comments" name="comments" rows="4" maxlength="2000"></textarea>
+                </div>
+
+                <div class="field">
+                  <label for="name">שם <span class="opt">רשות</span></label>
+                  <input type="text" id="name" name="name" autocomplete="name" maxlength="120">
+                </div>
+              </div>
+
+              <div class="hp" aria-hidden="true">
+                <label for="website">אין למלא שדה זה</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="submit-row">
+                <button type="submit" class="btn btn-primary" id="submit-btn">
+                  <span class="spinner" aria-hidden="true"></span>
+                  <span class="btn-label">שליחת המשוב</span>
+                </button>
+                <p class="privacy">התשובות ישמשו את צוות יום העיון בלבד, לשיפור ימי העיון הבאים.</p>
+              </div>
+            </form>
+            <noscript><p class="form-status">כדי לשלוח את המשוב יש להפעיל JavaScript בדפדפן.</p></noscript>
+          </div>
+
+          <div class="success" id="success" hidden>
+            <div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h2 id="success-title" tabindex="-1">תודה רבה על המשוב</h2>
+            <p>התשובות שלך נשמרו, והן חשובות לנו מאוד.</p>
+            <p>נשמח לראותך ביום העיון הבא.</p>
+            <div class="actions">
+              <a class="btn btn-ghost" href="./">לדף יום העיון</a>
+              <button type="button" class="btn btn-ghost" id="again-btn">מילוי משוב נוסף</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <img src="assets/logo.png" alt="" width="223" height="217">
+      <p>יום העיון השנתי של סקטור קרימינולוגים קליניים · המרכז לבריאות הנפש שער מנשה</p>
+    </div>
+  </footer>
+
+  <script>
+    /* ===== הגדרות: להדביק כאן את כתובת ה-Web App של apps-script/Feedback.gs ===== */
+    const CONFIG = {
+      scriptUrl: 'PASTE_FEEDBACK_WEB_APP_URL_HERE'
+    };
+    const SENT_KEY = 'feedback-2026-sent';
+
+    /* ----- בניית סולמות 1–5 ----- */
+    document.querySelectorAll('.rate').forEach(box => {
+      const name = box.dataset.name;
+      const low = box.dataset.low || 'במידה מועטה';
+      const high = box.dataset.high || 'במידה רבה';
+      for (let i = 1; i <= 5; i++) {
+        const label = document.createElement('label');
+        const input = document.createElement('input');
+        input.type = 'radio';
+        input.name = name;
+        input.value = String(i);
+        input.setAttribute('aria-label', i + (i === 1 ? ' – ' + low : i === 5 ? ' – ' + high : ''));
+        const span = document.createElement('span');
+        span.textContent = i;
+        span.setAttribute('aria-hidden', 'true');
+        label.append(input, span);
+        box.append(label);
+      }
+      const ends = document.createElement('div');
+      ends.className = 'rate-ends';
+      ends.setAttribute('aria-hidden', 'true');
+      ends.innerHTML = '<span></span><span></span>';
+      ends.children[0].textContent = '1 · ' + low;
+      ends.children[1].textContent = high + ' · 5';
+      box.after(ends);
+
+      // לחיצה חוזרת על דירוג שנבחר מבטלת אותו (שאלות רשות)
+      if (!box.hasAttribute('data-required')) {
+        box.querySelectorAll('input').forEach(input => {
+          let was = false;
+          input.addEventListener('pointerdown', () => { was = input.checked; });
+          input.addEventListener('click', () => { if (was) { input.checked = false; was = false; } });
+        });
+      }
+    });
+
+    /* ----- "אחר" ב"איך שמעת" ----- */
+    (function () {
+      const other = document.getElementById('heard-other');
+      const wrap = document.getElementById('heardOther-wrap');
+      other.addEventListener('change', () => {
+        wrap.hidden = !other.checked;
+        if (other.checked) document.getElementById('heardOther').focus();
+      });
+    })();
+
+    /* ----- שליחה ----- */
+    (function () {
+      const form = document.getElementById('fb-form');
+      const btn = document.getElementById('submit-btn');
+      const status = document.getElementById('form-status');
+      const overallGroup = document.getElementById('overall-group');
+      const overallErr = document.getElementById('err-overall');
+      let sending = false;
+
+      function showSuccess() {
+        document.getElementById('form-wrap').hidden = true;
+        document.getElementById('success').hidden = false;
+      }
+
+      // מי שכבר שלח/ה מהמכשיר הזה – רואה תודה (עם אפשרות למלא שוב)
+      try { if (localStorage.getItem(SENT_KEY)) showSuccess(); } catch (e) {}
+
+      document.getElementById('again-btn').addEventListener('click', () => {
+        form.reset();
+        document.getElementById('heardOther-wrap').hidden = true;
+        document.getElementById('success').hidden = true;
+        document.getElementById('form-wrap').hidden = false;
+        document.getElementById('survey').scrollIntoView();
+      });
+
+      function setOverallError(msg) {
+        overallErr.textContent = msg;
+        if (msg) overallGroup.setAttribute('aria-invalid', 'true');
+        else overallGroup.removeAttribute('aria-invalid');
+      }
+      form.querySelectorAll('input[name="overall"]').forEach(r =>
+        r.addEventListener('change', () => setOverallError('')));
+
+      function setSending(on) {
+        sending = on;
+        btn.disabled = on;
+        btn.classList.toggle('is-sending', on);
+        btn.querySelector('.btn-label').textContent = on ? 'שולחים…' : 'שליחת המשוב';
+      }
+
+      form.addEventListener('submit', async e => {
+        e.preventDefault();
+        if (sending) return;
+        status.textContent = '';
+
+        const fd = new FormData(form);
+        if (!fd.get('overall')) {
+          setOverallError('נא לבחור דירוג כללי ליום העיון (1–5)');
+          overallGroup.scrollIntoView({ block: 'center' });
+          form.querySelector('input[name="overall"]').focus({ preventScroll: true });
+          return;
+        }
+
+        if (!/^https:\/\/script\.google\.com\//.test(CONFIG.scriptUrl)) {
+          status.textContent = 'השאלון עדיין לא חובר לגיליון התשובות (חסרה כתובת Apps Script בקוד).';
+          status.scrollIntoView({ block: 'center' });
+          return;
+        }
+
+        const data = new URLSearchParams();
+        for (const [k, v] of fd) {
+          if (k === 'heard') continue;
+          data.append(k, String(v).trim());
+        }
+        data.set('heard', fd.getAll('heard').join(','));
+        if (!fd.getAll('heard').includes('אחר')) data.set('heardOther', '');
+
+        setSending(true);
+        try {
+          const res = await fetch(CONFIG.scriptUrl, { method: 'POST', body: data });
+          const out = await res.json();
+          if (!out.ok) throw new Error(out.error || 'server');
+          try { localStorage.setItem(SENT_KEY, '1'); } catch (e) {}
+          showSuccess();
+          document.getElementById('survey').scrollIntoView();
+          document.getElementById('success-title').focus({ preventScroll: true });
+        } catch (err) {
+          status.textContent = 'משהו השתבש בשליחה. התשובות שמילאת נשמרו בטופס – אפשר לנסות שוב בעוד רגע.';
+          status.scrollIntoView({ block: 'center' });
+        } finally {
+          setSending(false);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

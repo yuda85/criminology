@@ -139,8 +139,8 @@
 
     .moments { padding-block: 0 clamp(28px, 5vw, 48px); }
     .moments-title { text-align: center; font-size: 1.05rem; font-weight: 600; color: var(--ink-mute); margin: 0 0 14px; font-family: var(--font-body); }
-    .moments-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .moments-row .photo { aspect-ratio: 3 / 2; border-width: 4px; }
+    .moments-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .moments-row .photo { aspect-ratio: 3 / 4; border-width: 4px; }
 
     /* ---------- Form ---------- */
     .survey { padding-block: clamp(8px, 2vw, 16px) clamp(56px, 9vw, 96px); }
@@ -284,7 +284,7 @@
       .container { padding-inline: 16px; }
       .actions .btn { flex: 1 1 auto; }
       .moments-row {
-        grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%;
+        grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62%;
         overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; gap: 12px;
       }
       .moments-row .photo { scroll-snap-align: center; box-shadow: none; }
@@ -327,8 +327,8 @@
         <div class="hero-art reveal reveal-2">
           <!-- תמונה ראשית מיום העיון (רוחבית). להחליף את הקובץ assets/photos/hero.jpg -->
           <figure class="photo photo-hero">
-            <img src="assets/photos/hero.jpg" width="1200" height="900"
-                 alt="האולם ביום העיון &quot;קירות נופלים בטיפול&quot;"
+            <img src="assets/photos/hero.jpg" width="768" height="576"
+                 alt="הקהל באולם ע&quot;ש בלה שניידר ביום העיון &quot;קירות נופלים בטיפול&quot;"
                  onerror="this.parentNode.classList.add('is-empty')">
             <div class="ph" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3.5"/></svg>
@@ -348,24 +348,31 @@
         <p class="moments-title">רגעים מיום העיון</p>
         <div class="moments-row">
           <figure class="photo">
-            <img src="assets/photos/moment-1.jpg" alt="רגע מיום העיון" loading="lazy" onerror="this.parentNode.classList.add('is-empty')">
+            <img src="assets/photos/moment-1.jpg" width="768" height="1024" alt="מרצה ליד הדוכן, ומאחוריה שקופית הפתיחה של יום העיון" loading="lazy" onerror="this.parentNode.classList.add('is-empty')">
             <div class="ph" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>
               <code>moment-1.jpg</code>
             </div>
           </figure>
           <figure class="photo">
-            <img src="assets/photos/moment-2.jpg" alt="רגע מיום העיון" loading="lazy" onerror="this.parentNode.classList.add('is-empty')">
+            <img src="assets/photos/moment-2.jpg" width="768" height="1024" alt="מרצה על הבמה, ומאחוריו שקופית הפתיחה של יום העיון" loading="lazy" onerror="this.parentNode.classList.add('is-empty')">
             <div class="ph" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>
               <code>moment-2.jpg</code>
             </div>
           </figure>
           <figure class="photo">
-            <img src="assets/photos/moment-3.jpg" alt="רגע מיום העיון" loading="lazy" onerror="this.parentNode.classList.add('is-empty')">
+            <img src="assets/photos/moment-3.jpg" width="768" height="1024" alt="מרצה על הבמה ליד שלט המרכז לבריאות הנפש שער מנשה" loading="lazy" onerror="this.parentNode.classList.add('is-empty')">
             <div class="ph" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>
               <code>moment-3.jpg</code>
+            </div>
+          </figure>
+          <figure class="photo">
+            <img src="assets/photos/moment-4.jpg" width="768" height="1024" alt="מרצה ליד הדוכן, ומאחוריה שקופית מתוך ההרצאה" loading="lazy" onerror="this.parentNode.classList.add('is-empty')">
+            <div class="ph" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>
+              <code>moment-4.jpg</code>
             </div>
           </figure>
         </div>
